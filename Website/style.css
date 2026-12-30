@@ -1142,5 +1142,10 @@ h2 span {
     .gallery-grid img { height: 240px; }
 }
 
+/* Keep the menu from crowding now that it has a Gallery link */
+@media (min-width: 701px) and (max-width: 900px) {
+    .navigation { gap: 12px; font-size: 13px; }
+    .logo-text span { font-size: 19px; }
+}
 
 
